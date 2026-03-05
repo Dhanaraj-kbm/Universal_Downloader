@@ -6,4 +6,4 @@ Features
 - segmented downloading
 - queue system
 - AI tagging
-- CLI tool
+- CLI toolupdate
